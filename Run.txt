@@ -1,0 +1,5 @@
+run a docker image locally make sure the udp port is 6831 
+-->"sudo docker ps | grep jaeger"
+
+cd every directory run main (a->b->c)
+hit curl http://localhost:8080/a
